@@ -80,6 +80,48 @@
       "visible": true,
       "zIndex": 4,
       "instanceId": "widget_1797884678773_3"
+    },
+    {
+      "instanceId": "widget_bbffb343-7153-4f3f-9087-a3bfadefbf29",
+      "widgetId": "codeweb-minimal-badge",
+      "name": "Codeweb-minimal-badge Widget",
+      "position": {
+        "x": 0,
+        "y": 1335
+      },
+      "size": {
+        "width": 800,
+        "height": 40
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_930fe889-6136-44c4-9e3c-17f0b70c8285",
+      "widgetId": "codeweb-social-badge",
+      "name": "Codeweb-social-badge Widget",
+      "position": {
+        "x": 0,
+        "y": 1267
+      },
+      "size": {
+        "width": 800,
+        "height": 44
+      },
+      "config": {
+        "platforms": [
+          "github",
+          "discord",
+          "youtube",
+          "gmail",
+          "portfolio"
+        ]
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
     }
   ],
   "globalStyles": {
@@ -96,7 +138,7 @@
   "templateId": "rugbedbugg",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797885549400_bw0ci",
-    "updatedAt": "2026-12-21T20:39:11.378Z"
+    "revision": "rev_1797886498871_ffkcl",
+    "updatedAt": "2026-12-21T20:55:02.416Z"
   }
 }
